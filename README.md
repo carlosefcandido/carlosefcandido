@@ -1,4 +1,4 @@
-# Olá, eu sou o Carlos Eduardo
+# Carlos Eduardo
 
 Senior Full Stack Developer com mais de 10 anos de experiência em desenvolvimento de software, integração de sistemas e automação de processos. Especialista na criação de APIs RESTful, soluções customizadas e fluxos de automação para os setores de saúde e sistemas ERP.
 
